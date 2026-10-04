@@ -14,7 +14,7 @@ I build real-time computer vision systems for retail and logistics, taking them 
 
 ### Tech stack
 
-`Python` `PyTorch` `OpenCV` `YOLO` `ONNX Runtime` `TensorRT` `CUDA` `VLM` `Gemini API` `scikit-learn`
+`Python` `PyTorch` `OpenCV` `YOLO` `ONNX Runtime` `TensorRT` `CUDA` `VLM` `LLM` `scikit-learn`
 `FastAPI` `TypeScript` `React` `Redux` `Tailwind CSS` `Docker` `Linux` `Git`
 
 ## Projects
