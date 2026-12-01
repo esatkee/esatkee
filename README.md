@@ -1,33 +1,28 @@
 # Esat Küçe
 
-**AI Engineer - Computer Vision | Edge AI** · Istanbul, Türkiye
+**Yapay Zekâ Mühendisi · Görüntü Analizi · Ürün Geliştirme**  
+İstanbul, Türkiye
 
-I build real-time computer vision systems for retail and logistics, taking them from data preparation and model development to edge deployment and integration into real products.
+Gerçek hayattaki ihtiyaçları kullanılabilir yazılım ürünlerine dönüştürmek için çalışıyorum. Özellikle perakende ve lojistikte, görüntülerden elde edilen bilgilerin ekiplerin günlük kararlarına katkı sağlamasına odaklanıyorum. İşe alım ve ticaret ağları alanlarında da insanların ve işletmelerin doğru fırsatlarla buluşmasını destekleyen projelere katkı veriyorum.
 
-### What I work on
+## Üzerinde çalıştığım projeler
 
-- **Multi-camera video analytics:** person, pose and object tracking, shelf-interaction analysis and VLM-based event verification for retail security
-- **Edge inference:** real-time CPU/GPU inference with ONNX Runtime and TensorRT
-- **In-store analytics:** visitor counting, entry/exit direction, zone occupancy and dwell time
-- **Camera-based measurement:** segmentation, camera calibration (ArUco/ChArUco) and stereo depth for box and pallet dimensions
-- **From model to product:** FastAPI services and React/TypeScript dashboards that put model outputs in front of users
+| Proje | Ne yapıyoruz? |
+| --- | --- |
+| [**Analysion**](https://github.com/analysion) | Ziyaretçi hareketlerini, alan yoğunluğunu ve masa kullanımını anlaşılır analizlere dönüştürüyoruz. |
+| [**ThirdEye Retail**](https://github.com/thirdeye-retail) | Mağaza ekiplerinin dikkat gerektiren olayları incelemesini ve raf eksiklerini takip etmesini kolaylaştırıyoruz. |
+| [**Lasttik · Turbo-Trans**](https://github.com/Turbo-Trans) | Sipariş, depo, yükleme ve sevkiyat süreçlerini bir araya getirerek daha verimli lojistik planlamasını destekliyoruz. |
+| [**TeknoBridge**](https://github.com/Teknobridge) | Teknopark şirketlerini öğrenciler, yeni mezunlar ve profesyonellerle buluşturan bir kariyer köprüsü kuruyoruz. |
+| [**UTEP Global Trade Network**](https://github.com/utep-gc) | Şirketlerin ürünlerini tanıtmasını, yeni iş bağlantıları kurmasını ve ticari fırsatlarını takip etmesini destekliyoruz. |
 
-### Tech stack
+## Çalışma yaklaşımım
 
-`Python` `PyTorch` `OpenCV` `YOLO` `ONNX Runtime` `TensorRT` `CUDA` `VLM` `LLM` `scikit-learn`
-`FastAPI` `TypeScript` `React` `Redux` `Tailwind CSS` `Docker` `Linux` `Git`
+Önce sahadaki ihtiyacı anlamaya, ardından onu anlaşılır ve kullanışlı bir deneyime dönüştürmeye önem veriyorum. Fikir geliştirmeden kullanıcıya ulaşan ürüne kadar sürecin farklı aşamalarında çalışıyor; yapay zekâ ve yazılımı günlük işlere fayda sağlayan çözümler üretmek için kullanıyorum.
 
-## Projects
+## Açık kaynak
 
-<p>
-<a href="https://github.com/Turbo-Trans"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/lasttik-project-card.svg" alt="Lasttik — Intelligent logistics. Open the project overview." width="48%"></a>
-<a href="https://github.com/kim-market"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/turbo-ai-vision-project-card.svg" alt="Turbo AI Vision — Computer vision for real-world operations. Open the project overview." width="48%"></a>
-</p>
+[**weather-ml**](https://github.com/esatkee/weather-ml) — Sensör verilerinden hava durumu tahmini üzerine geliştirdiğim makine öğrenmesi projesi.
 
-**Open source**
+## İletişim
 
-- [weather-ml](https://github.com/esatkee/weather-ml): weather prediction from IoT sensor data; feature selection with PCA/LDA/RFE and comparison of scikit-learn models
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/esat-k%C3%BC%C3%A7e-aaa124382) · [Email](mailto:esat2250@gmail.com)
+Proje ve iş birliği için [LinkedIn](https://www.linkedin.com/in/esat-k%C3%BC%C3%A7e-aaa124382) üzerinden ulaşabilir veya [e-posta](mailto:esat2250@gmail.com) gönderebilirsiniz.
