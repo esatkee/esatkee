@@ -1,28 +1,28 @@
-# Esat Küçe
+<p align="center">
+  <img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/profile-hero-v2.svg" width="100%" alt="Esat Küçe — AI Engineer · Computer Vision. Görüntü analizinden günlük hayatta kullanılan ürünlere." />
+</p>
 
-**Yapay Zekâ Mühendisi · Görüntü Analizi · Ürün Geliştirme**  
-İstanbul, Türkiye
+<p align="center">
+  Perakende ve lojistik için yapay zekâ çözümleri geliştiriyor,<br />
+  farklı alanlardaki ürünlerin fikirden kullanıma uzanan yolculuğunda çalışıyorum.
+</p>
 
-Gerçek hayattaki ihtiyaçları kullanılabilir yazılım ürünlerine dönüştürmek için çalışıyorum. Özellikle perakende ve lojistikte, görüntülerden elde edilen bilgilerin ekiplerin günlük kararlarına katkı sağlamasına odaklanıyorum. İşe alım ve ticaret ağları alanlarında da insanların ve işletmelerin doğru fırsatlarla buluşmasını destekleyen projelere katkı veriyorum.
+<p align="center">
+  <a href="https://www.linkedin.com/in/esat-k%C3%BC%C3%A7e-aaa124382"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
+  <a href="mailto:esat2250@gmail.com"><b>E-posta ↗</b></a>
+</p>
 
-## Üzerinde çalıştığım projeler
+## Projeler
 
-| Proje | Ne yapıyoruz? |
-| --- | --- |
-| [**Analysion**](https://github.com/analysion) | Ziyaretçi hareketlerini, alan yoğunluğunu ve masa kullanımını anlaşılır analizlere dönüştürüyoruz. |
-| [**ThirdEye Retail**](https://github.com/thirdeye-retail) | Mağaza ekiplerinin dikkat gerektiren olayları incelemesini ve raf eksiklerini takip etmesini kolaylaştırıyoruz. |
-| [**Lasttik · Turbo-Trans**](https://github.com/Turbo-Trans) | Sipariş, depo, yükleme ve sevkiyat süreçlerini bir araya getirerek daha verimli lojistik planlamasını destekliyoruz. |
-| [**TeknoBridge**](https://github.com/Teknobridge) | Teknopark şirketlerini öğrenciler, yeni mezunlar ve profesyonellerle buluşturan bir kariyer köprüsü kuruyoruz. |
-| [**UTEP Global Trade Network**](https://github.com/utep-gc) | Şirketlerin ürünlerini tanıtmasını, yeni iş bağlantıları kurmasını ve ticari fırsatlarını takip etmesini destekliyoruz. |
-
-## Çalışma yaklaşımım
-
-Önce sahadaki ihtiyacı anlamaya, ardından onu anlaşılır ve kullanışlı bir deneyime dönüştürmeye önem veriyorum. Fikir geliştirmeden kullanıcıya ulaşan ürüne kadar sürecin farklı aşamalarında çalışıyor; yapay zekâ ve yazılımı günlük işlere fayda sağlayan çözümler üretmek için kullanıyorum.
-
-## Açık kaynak
-
-[**weather-ml**](https://github.com/esatkee/weather-ml) — Sensör verilerinden hava durumu tahmini üzerine geliştirdiğim makine öğrenmesi projesi.
-
-## İletişim
-
-Proje ve iş birliği için [LinkedIn](https://www.linkedin.com/in/esat-k%C3%BC%C3%A7e-aaa124382) üzerinden ulaşabilir veya [e-posta](mailto:esat2250@gmail.com) gönderebilirsiniz.
+<p>
+  <a href="https://github.com/analysion"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/project-analysion-v2.svg" width="49%" alt="Analysion — ziyaretçi hareketleri ve alan kullanım analitiği" /></a>
+  <a href="https://github.com/thirdeye-retail"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/project-thirdeye-v2.svg" width="49%" alt="ThirdEye Retail — mağaza güvenliği ve raf takibi" /></a>
+</p>
+<p>
+  <a href="https://github.com/Turbo-Trans"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/project-lasttik-v2.svg" width="49%" alt="Lasttik — lojistik yönetimi ve operasyon planlama" /></a>
+  <a href="https://github.com/Teknobridge"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/project-teknobridge-v2.svg" width="49%" alt="TeknoBridge — teknopark şirketleri ile yetenekler arasında kariyer köprüsü" /></a>
+</p>
+<p>
+  <a href="https://github.com/utep-gc"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/project-utep-v2.svg" width="49%" alt="UTEP Global Trade Network — şirketler ve ticaret fırsatları" /></a>
+  <a href="https://www.linkedin.com/in/esat-k%C3%BC%C3%A7e-aaa124382"><img src="https://raw.githubusercontent.com/esatkee/esatkee/main/assets/project-contact-v2.svg" width="49%" alt="Proje ve iş birliği için iletişime geçin" /></a>
+</p>
